@@ -828,3 +828,7 @@ tyler.logs.roku.com
 victoria.logs.roku.com
 windsor.logs.roku.com
 wwwimg.roku.comz
+#############################
+# Microsoft
+#############################
+cdn.hubblecontent.osi.office.net # PowerPoint images
