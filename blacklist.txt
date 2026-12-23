@@ -833,3 +833,17 @@ wwwimg.roku.comz
 # Microsoft
 #############################
 cdn.hubblecontent.osi.office.net # PowerPoint images
+###############################################
+#  Filter GIFs
+###############################################
+dribbble.com
+tenor.co
+tenor.com
+tenor.googleapis.com
+tenor.google.com
+media.tenor.com
+giphy.com
+cdn2.smoot.apple.com
+smoot.apple.com
+giphyscripts.s3.amazonaws.com
+limited-prod.giphy.map.fastly.net
